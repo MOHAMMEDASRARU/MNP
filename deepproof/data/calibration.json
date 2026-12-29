@@ -1,0 +1,239 @@
+{
+  "fit_date": "2026-12-29T14:24:24.944232+00:00",
+  "split": "all",
+  "num_samples": 10,
+  "temperatures": {
+    "image_detector": 1.35,
+    "reconstruction": 1.15,
+    "physics_checker": 1.1,
+    "lipsync": 1.15,
+    "voice_detector": 0.7587,
+    "metadata": 0.2782,
+    "factcheck": 1.2
+  },
+  "fusion_weights": {
+    "metadata": 0.45,
+    "image_detector": 1.35,
+    "reconstruction": 1.0,
+    "physics_checker": 0.9
+  },
+  "bias": 0.0,
+  "validation_metrics": {
+    "image": {
+      "n_samples": 2,
+      "fitted": false,
+      "before_log_loss": 0.5046,
+      "after_log_loss": 0.5046,
+      "before_ece": 0.392,
+      "after_ece": 0.392,
+      "after_auc": 1.0,
+      "after_accuracy": 1.0
+    },
+    "audio": {
+      "n_samples": 7,
+      "fitted": true,
+      "before_log_loss": 0.5558,
+      "after_log_loss": 0.6184,
+      "before_ece": 0.4174,
+      "after_ece": 0.2124,
+      "after_auc": 1.0,
+      "after_accuracy": 0.5714
+    },
+    "video": {
+      "n_samples": 1,
+      "fitted": false,
+      "before_log_loss": 0.6624,
+      "after_log_loss": 0.6624,
+      "before_ece": 0.4844,
+      "after_ece": 0.4844,
+      "after_auc": null,
+      "after_accuracy": 1.0
+    }
+  },
+  "by_media": {
+    "image": {
+      "media_type": "image",
+      "fitted": false,
+      "num_samples": 2,
+      "temperatures": {
+        "metadata": 1.25,
+        "image_detector": 1.35,
+        "reconstruction": 1.15,
+        "physics_checker": 1.1
+      },
+      "platt_params": {
+        "metadata": {
+          "a": 0.8,
+          "b": 0.0,
+          "n_applicable": 2
+        },
+        "image_detector": {
+          "a": 0.7407,
+          "b": 0.0,
+          "n_applicable": 2
+        },
+        "reconstruction": {
+          "a": 0.8696,
+          "b": 0.0,
+          "n_applicable": 2
+        },
+        "physics_checker": {
+          "a": 0.9091,
+          "b": 0.0,
+          "n_applicable": 2
+        }
+      },
+      "fusion_weights": {
+        "metadata": 0.45,
+        "image_detector": 1.35,
+        "reconstruction": 1.0,
+        "physics_checker": 0.9
+      },
+      "missing_weights": {
+        "metadata": 0.0,
+        "image_detector": 0.0,
+        "reconstruction": 0.0,
+        "physics_checker": 0.0
+      },
+      "bias": 0.0,
+      "validation_metrics": {
+        "n_samples": 2,
+        "fitted": false,
+        "before_log_loss": 0.5046,
+        "after_log_loss": 0.5046,
+        "before_ece": 0.392,
+        "after_ece": 0.392,
+        "after_auc": 1.0,
+        "after_accuracy": 1.0
+      }
+    },
+    "audio": {
+      "media_type": "audio",
+      "fitted": true,
+      "num_samples": 7,
+      "temperatures": {
+        "metadata": 0.2782,
+        "voice_detector": 0.7587,
+        "factcheck": 1.2
+      },
+      "platt_params": {
+        "metadata": {
+          "a": 3.5941,
+          "b": 0.0,
+          "n_applicable": 7
+        },
+        "voice_detector": {
+          "a": 1.318,
+          "b": 0.0,
+          "n_applicable": 7
+        },
+        "factcheck": {
+          "a": 0.8333,
+          "b": 0.0,
+          "n_applicable": 0
+        }
+      },
+      "fusion_weights": {
+        "metadata": 0.0,
+        "voice_detector": 0.6528,
+        "factcheck": 0.0
+      },
+      "missing_weights": {
+        "metadata": 0.0,
+        "voice_detector": 0.0,
+        "factcheck": 0.0
+      },
+      "bias": 0.073,
+      "validation_metrics": {
+        "n_samples": 7,
+        "fitted": true,
+        "before_log_loss": 0.5558,
+        "after_log_loss": 0.6184,
+        "before_ece": 0.4174,
+        "after_ece": 0.2124,
+        "after_auc": 1.0,
+        "after_accuracy": 0.5714
+      }
+    },
+    "video": {
+      "media_type": "video",
+      "fitted": false,
+      "num_samples": 1,
+      "temperatures": {
+        "metadata": 1.25,
+        "image_detector": 1.35,
+        "reconstruction": 1.15,
+        "physics_checker": 1.1,
+        "voice_detector": 1.3,
+        "lipsync": 1.15,
+        "factcheck": 1.2
+      },
+      "platt_params": {
+        "metadata": {
+          "a": 0.8,
+          "b": 0.0,
+          "n_applicable": 1
+        },
+        "image_detector": {
+          "a": 0.7407,
+          "b": 0.0,
+          "n_applicable": 1
+        },
+        "reconstruction": {
+          "a": 0.8696,
+          "b": 0.0,
+          "n_applicable": 1
+        },
+        "physics_checker": {
+          "a": 0.9091,
+          "b": 0.0,
+          "n_applicable": 1
+        },
+        "voice_detector": {
+          "a": 0.7692,
+          "b": 0.0,
+          "n_applicable": 1
+        },
+        "lipsync": {
+          "a": 0.8696,
+          "b": 0.0,
+          "n_applicable": 1
+        },
+        "factcheck": {
+          "a": 0.8333,
+          "b": 0.0,
+          "n_applicable": 0
+        }
+      },
+      "fusion_weights": {
+        "metadata": 0.45,
+        "image_detector": 1.35,
+        "reconstruction": 1.0,
+        "physics_checker": 0.9,
+        "voice_detector": 1.3,
+        "lipsync": 1.15,
+        "factcheck": 0.4
+      },
+      "missing_weights": {
+        "metadata": 0.0,
+        "image_detector": 0.0,
+        "reconstruction": 0.0,
+        "physics_checker": 0.0,
+        "voice_detector": 0.0,
+        "lipsync": 0.0,
+        "factcheck": 0.0
+      },
+      "bias": 0.0,
+      "validation_metrics": {
+        "n_samples": 1,
+        "fitted": false,
+        "before_log_loss": 0.6624,
+        "after_log_loss": 0.6624,
+        "before_ece": 0.4844,
+        "after_ece": 0.4844,
+        "after_auc": null,
+        "after_accuracy": 1.0
+      }
+    }
+  }
+}

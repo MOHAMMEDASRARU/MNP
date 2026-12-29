@@ -1,0 +1,9 @@
+section,group,count,auc,accuracy,f1,ece,recall,fpr
+overall,audio_all,7,1.0,0.7143,0.6667,0.3742,,
+generator_recall,tts,4,1.0,,0.6667,0.3742,0.5,
+real_group_fpr,real,3,,,,,,0.0
+audio_language,en,2,1.0,0.5,0.0,0.389,0.0,0.0
+audio_language,hi,2,1.0,1.0,1.0,0.3459,1.0,0.0
+audio_language,ta,2,1.0,0.5,0.0,0.4363,0.0,0.0
+audio_language,unknown,1,,1.0,1.0,0.2775,1.0,
+audio_compressed,false,7,1.0,0.7143,0.6667,0.3742,0.5,0.0

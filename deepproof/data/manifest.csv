@@ -1,0 +1,11 @@
+path,label,media,generator,degraded,split,language,codec,compressed
+samples/demo_fake_spliced.png,fake,image,spliced,false,calib,,png,false
+samples/demo_real_portrait.png,real,image,real,false,test,,png,false
+samples/demo_speech.wav,fake,audio,tts,false,calib,unknown,pcm_16,false
+samples/demo_talking_video.mp4,real,video,real,false,calib,en,mp4,true
+samples/real_en.wav,real,audio,real,false,calib,en,float,false
+samples/real_hi.wav,real,audio,real,false,calib,hi,float,false
+samples/real_ta.wav,real,audio,real,false,test,ta,float,false
+samples/tts_en.wav,fake,audio,tts,false,calib,en,pcm_16,false
+samples/tts_hi.wav,fake,audio,tts,false,test,hi,pcm_16,false
+samples/tts_ta.wav,fake,audio,tts,false,test,ta,pcm_16,false

@@ -1,0 +1,9 @@
+section,group,count,auc,accuracy,f1,ece,recall,fpr
+overall,video_all,1,,0.0,0.0,0.5168,,
+real_group_fpr,real,1,,,,,,1.0
+video_tool,physics_checker,1,,1.0,0.0,0.153,,0.0
+video_tool,lipsync,1,,1.0,0.0,0.4783,,0.0
+video_tool,image_detector,1,,1.0,0.0,0.468,,0.0
+video_tool,reconstruction,1,,0.0,0.0,0.5118,,1.0
+video_tool,voice_detector,1,,0.0,0.0,0.7518,,1.0
+video_tool,metadata,1,,0.0,0.0,0.516,,1.0

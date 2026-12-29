@@ -1,0 +1,4 @@
+section,group,count,auc,accuracy,f1,ece,recall,fpr
+overall,image_all,2,1.0,1.0,1.0,0.3981,,
+generator_recall,spliced,1,1.0,,1.0,0.3981,1.0,
+real_group_fpr,real,1,,,,,,0.0
