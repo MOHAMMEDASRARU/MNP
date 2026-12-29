@@ -1,0 +1,24 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Heavy downloaded ML weights & local caches
+deepproof/data/cache/
+deepproof/data/models/
+
+# Frontend dependencies, build output & TS incremental cache
+deepproof/frontend/node_modules/
+deepproof/frontend/dist/
+*.tsbuildinfo
+
+# Runtime case artifacts (preserve benchmark outputs under outputs/eval/)
+deepproof/outputs/*
+!deepproof/outputs/eval/
